@@ -70,7 +70,7 @@ ninja.data = [{
               window.location.href = "/projects/3_three_gorges/";
             },},{id: "projects-water-storage-warning-thresholds-of-municipal-hydraulic-projects",
           title: 'Water Storage Warning Thresholds of Municipal Hydraulic Projects',
-          description: "Regional Research Project (Completed)",
+          description: "Regional Research Project (Completed · Integrated into Chongqing Smart Hydraulic Engineering Management System)",
           section: "Projects",handler: () => {
               window.location.href = "/projects/4_municipal_storage_threshold/";
             },},{

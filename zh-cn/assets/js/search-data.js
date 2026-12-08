@@ -70,7 +70,7 @@ ninja.data = [{
               window.location.href = "/zh-cn/projects/3_three_gorges/";
             },},{id: "projects-全市水利工程蓄水预警阈值研究",
           title: '全市水利工程蓄水预警阈值研究',
-          description: "地方科研项目（已结题）",
+          description: "地方科研项目（已结题 · 成果已接入重庆市水利工程智管系统）",
           section: "科研项目",handler: () => {
               window.location.href = "/zh-cn/projects/4_municipal_storage_threshold/";
             },},{
