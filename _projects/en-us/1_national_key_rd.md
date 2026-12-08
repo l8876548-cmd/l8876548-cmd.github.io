@@ -15,7 +15,7 @@ related_publications: true
 
 ### Overview & Contributions
 
-- Proposed an innovative drought-limited water level (DLWL) determination method for emergency drought-resistant reservoirs based on the **"wide and shallow damage"** principle and joint utilization of **dead storage capacity**.
+- Formulated a long-series multi-objective DLWL determination model and a **DLWL–dead storage joint operation rule** tailored to **emergency drought-resistant backup reservoirs** (addressing hydro-meteorological asynchrony between backup water sources and demand areas) based on the "wide and shallow damage" principle.
 - Independently developed a Python-based full-process reservoir operation simulation model coupled with the **NSGA-II** multi-objective evolutionary algorithm to solve Pareto fronts minimizing period-average water shortage rate and severe shortage periods, applied to the **Deze Reservoir** (emergency backup source for Kunming City) {% cite liu2025backup %}.
 - Analyzed the water supply and regulation rules of the **Wangkuai Reservoir** in Hebei Province, applying reverse-order recursion to precisely determine its DLWL and evaluate supply guarantee rates and shortage reductions {% cite cheng2026controlling %}.
 - Served as a core author of the project technical report and contributed to writing and coordinating Chapter 7 of the project research monograph.

@@ -42,19 +42,21 @@
       year: Completed
       description:
         - Independently developed a Python-based full-process operation simulation model for the Three Gorges Reservoir integrating flood control, hydropower generation, navigation, and ecological requirements.
-        - Proposed a phased drought-limited water level (DLWL) framework covering flood-season temporary raising, impoundment assurance, and dry-season reverse-order recursion.
+        - Developed a phased drought-limited water level (DLWL) determination and multi-condition triggering operation scheme aligned with existing Three Gorges Reservoir regulations, integrating flood-season temporary raising, replenishment-period impoundment assurance, and dry-season reverse-order recursion.
         - Developed Monte Carlo stochastic simulation programs and error probability density models to validate operation schemes under runoff forecast uncertainty, and carried out four-dimensional DLWL optimization.
         - Served as a core author of the technical research report and led project acceptance documentation; the project passed acceptance with a formal letter of appreciation.
     - title: Determination of Drought-Limited (Warning) Water Level and Smart Emergency Drought Operation under Extreme Drought
       institution: National Key R&D Program of China (No. 2021YFC3000205)
       year: Completed
       description:
-        - Proposed a DLWL determination method based on the "wide and shallow damage" principle and joint utilization of dead storage capacity.
+        - Formulated a long-series multi-objective DLWL determination model and a DLWL–dead storage joint operation rule tailored to emergency drought-resistant backup reservoirs (addressing hydro-meteorological asynchrony between backup sources and demand areas) based on the "wide and shallow damage" principle.
         - Built a Python reservoir simulation model coupled with NSGA-II to solve multi-objective Pareto fronts for the Deze Reservoir, and applied reverse-order recursion to calculate and evaluate DLWLs for the Wangkuai Reservoir.
         - Core author of the project technical report and Chapter 7 of the project research monograph.
     - title: Study on Water Storage Warning Thresholds of Municipal Hydraulic Projects
       institution: Regional Research Project
       year: Completed
+      description:
+        - Calculated water storage warning thresholds for Chongqing Municipality and its districts and counties; the results have been integrated into the Chongqing Smart Hydraulic Engineering Management System.
 
 - title: Research Interests & Skills
   type: nested_list
