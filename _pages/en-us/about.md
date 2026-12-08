@@ -3,33 +3,37 @@ page_id: about
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Ph.D. Candidate, Capital Normal University &amp; China Institute of Water Resources and Hydropower Research (IWHR)
 
 profile:
   align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  # To display a profile photo, place it at assets/img/prof_pic.jpg and uncomment the next line:
+  # image: prof_pic.jpg
+  image_circular: false
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p><strong>Zhiyi Liu (刘至一)</strong></p>
+    <p>College of Resource Environment and Tourism, Capital Normal University</p>
+    <p>State Key Laboratory of Water Cycle and Water Security, IWHR</p>
+    <p>Beijing, China</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: true
+social: true
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: true
+  scrollable: true
+  limit: 5
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
+  scrollable: false
+  limit: 3
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am **Zhiyi Liu (刘至一)**, currently a Ph.D. candidate in **Cartography and Geographic Information System** at the College of Resource Environment and Tourism, **Capital Normal University**, jointly trained with the **State Key Laboratory of Water Cycle and Water Security, China Institute of Water Resources and Hydropower Research (IWHR)** (Sep. 2026 – Present). Previously, I received my Master's degree in **Hydraulic Engineering** from Capital Normal University under the joint training program with IWHR (Sep. 2023 – Jun. 2026).
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/multi-language-al-folio/publications/) automatically.
+My research focuses on **hydrology and water resources**, **reservoir drought-resistant operation**, and **hydrological forecasting**, including:
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+- **Drought-Limited Water Level (DLWL) & Emergency Drought Operation**: Phased and graded DLWL determination, dynamic control strategies under extreme drought, and joint utilization of dead storage capacity for multipurpose and backup reservoirs.
+- **Water Resources System Simulation & Multi-Objective Optimization**: Python-based full-process reservoir operation modeling, NSGA-II Pareto optimization, and Monte Carlo uncertainty verification under runoff forecast errors.
+- **Deep Learning Hydrological Forecasting**: Optimization of LSTM inflow forecasting models tailored to reservoir scheduling rules.

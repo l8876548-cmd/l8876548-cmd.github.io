@@ -2,15 +2,24 @@
   &copy;
   {{- site.data[site.active_lang].strings.footer.copyright }}
   {{ site.time | date: '%Y' }}
-  {{ site.first_name }}
-  {{ site.middle_name }}
-  {{ site.last_name }}. {{ site.data[site.active_lang].strings.footer_text }}
+  {% if site.active_lang == 'zh-cn' %}
+    刘至一.
+  {% else %}
+    {{ site.first_name }}
+    {{ site.middle_name }}
+    {{ site.last_name }}.
+  {% endif %}
+  {{ site.data[site.active_lang].strings.footer.footer_text }}
   {% if site.impressum_path %}
     <a href="{{ site.url }}{{ site.baseurl }}{{ site.impressum_path }}">Impressum</a>.
   {% endif %}
   {% if site.last_updated %}
     {{- site.data[site.active_lang].strings.footer.last_updated }}
-    {{ 'now' | date: '%B %d, %Y' }}.
+    {% if site.active_lang == 'zh-cn' %}
+      {{ 'now' | date: '%Y-%m-%d' }}.
+    {% else %}
+      {{ 'now' | date: '%B %d, %Y' }}.
+    {% endif %}
   {% endif %}
 {% endcapture %}
 

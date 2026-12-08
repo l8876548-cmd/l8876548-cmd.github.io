@@ -48,9 +48,18 @@
   <!-- Entry bib key -->
   <div id="{{ entry.key }}" class="{% if site.enable_publication_thumbnails %}col-sm-8{% else %}col-sm-10{% endif %}">
     <!-- Title -->
-    <div class="title">{{ entry.title }}</div>
+    <div class="title">
+      {% if site.active_lang == 'zh-cn' and entry.title_zh %}
+        {{ entry.title_zh }}
+      {% else %}
+        {{ entry.title }}
+      {% endif %}
+    </div>
     <!-- Author -->
     <div class="author">
+      {% if site.active_lang == 'zh-cn' and entry.author_zh %}
+        {{ entry.author_zh | replace: '刘至一', '<em>刘至一</em>' }}
+      {% else %}
       {% assign author_array_size = entry.author_array | size %}
 
       {% assign author_array_limit = author_array_size %}
@@ -148,13 +157,18 @@
         >
         </i>
       {% endif %}
+      {% endif %}
     </div>
 
     <!-- Journal/Book title and date -->
     {% assign proceedings = 'inproceedings,incollection' | split: ',' %}
     {% assign thesis = 'thesis,mastersthesis,phdthesis' | split: ',' %}
     {% if entry.type == 'article' %}
-      {% capture entrytype %}<em>{{ entry.journal }}</em>{% endcapture %}
+      {% if site.active_lang == 'zh-cn' and entry.journal_zh %}
+        {% capture entrytype %}<em>{{ entry.journal_zh }}</em>{% endcapture %}
+      {% else %}
+        {% capture entrytype %}<em>{{ entry.journal }}</em>{% endcapture %}
+      {% endif %}
     {% elsif proceedings contains entry.type %}
       {% capture entrytype %}<em>In {{ entry.booktitle }}</em>{% endcapture %}
     {% elsif thesis contains entry.type %}
@@ -196,11 +210,14 @@
           {%- if entry.award_name %}{{ entry.award_name }}{% else %}Awarded{% endif -%}
         </a>
       {% endif %}
-      {% if entry.abstract %}
-        <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+      {% if entry.abstract or entry.abstract_zh %}
+        <a class="abstract btn btn-sm z-depth-0" role="button">{{ site.data[site.active_lang].strings.bibliography.abstract }}</a>
       {% endif %}
       {% if entry.doi %}
         <a href="https://doi.org/{{ entry.doi }}" class="btn btn-sm z-depth-0" role="button">DOI</a>
+      {% endif %}
+      {% if entry.cnki %}
+        <a href="{{ entry.cnki }}" class="btn btn-sm z-depth-0" role="button">{% if site.active_lang == 'zh-cn' %}知网{% else %}CNKI{% endif %}</a>
       {% endif %}
       {% if entry.arxiv %}
         <a href="http://arxiv.org/abs/{{ entry.arxiv }}" class="btn btn-sm z-depth-0" role="button">arXiv</a>
@@ -371,10 +388,16 @@
       </div>
     {% endif %}
 
-    {% if entry.abstract %}
+    {% if entry.abstract or entry.abstract_zh %}
       <!-- Hidden abstract block -->
       <div class="abstract hidden">
-        <p>{{ entry.abstract }}</p>
+        <p>
+          {% if site.active_lang == 'zh-cn' and entry.abstract_zh %}
+            {{ entry.abstract_zh }}
+          {% else %}
+            {{ entry.abstract }}
+          {% endif %}
+        </p>
       </div>
     {% endif %}
 

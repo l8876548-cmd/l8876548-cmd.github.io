@@ -3,11 +3,11 @@ page_id: projects
 layout: page
 title: projects
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: Research projects in reservoir drought operation, drought-limited water level determination, and hydrological risk prevention.
 nav: true
 nav_order: 3
-display_categories: [work, fun]
-horizontal: false
+display_categories: [national, industry]
+horizontal: true
 ---
 
 <!-- pages/projects.md -->

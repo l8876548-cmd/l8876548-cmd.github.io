@@ -3,8 +3,10 @@
   <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
     <div class="container">
       {% if page.permalink != '/' %}
-        <a class="navbar-brand title font-weight-lighter" href="{{ site.baseurl }}/">
-          {% if site.title == 'blank' %}
+        <a class="navbar-brand title font-weight-lighter" href="{{ '/' | relative_url }}">
+          {% if site.active_lang == 'zh-cn' %}
+            <span class="font-weight-bold">刘至一</span>
+          {% elsif site.title == 'blank' %}
             {% if site.first_name %}
               <span class="font-weight-bold">
                 {{- site.first_name -}}
@@ -14,7 +16,7 @@
               {{- site.middle_name -}}
             {% endif %}
             {% if site.last_name %}
-              {{- site.last_name -}}
+              {{ ' ' }}{{- site.last_name -}}
             {% endif %}
           {% else %}
             {{- site.title -}}
@@ -135,20 +137,20 @@
               {% endif %}
               <li class="nav-item active">
                 {% if site.active_lang == site.default_lang %}
-                  <a class="nav-link" {% static_href -%} href="{{ site.baseurl }}/{{ other_language }}{{ page.url }}" {%- endstatic_href %}>
-                    {% if site.country_flag %}
-                      <span class="fi fi-{{ other_language | split: "-" | last }}"></span>
+                  <a class="nav-link" aria-label="Switch to Chinese" {% static_href -%} href="{{ site.baseurl }}/{{ other_language }}{{ page.url }}" {%- endstatic_href %}>
+                    {% if other_language == 'zh-cn' %}
+                      中文
                     {% else %}
                       {{ other_language | upcase }}
-                    {%- endif -%}
+                    {% endif %}
                   </a>
                 {% else %}
-                  <a class="nav-link" {% static_href -%} href="{{ site.baseurl }}{{ page.url }}" {%- endstatic_href %}>
-                    {% if site.country_flag %}
-                      <span class="fi fi-{{ site.default_lang | split: "-" | last }}"></span>
+                  <a class="nav-link" aria-label="Switch to English" {% static_href -%} href="{{ site.baseurl }}{{ page.url }}" {%- endstatic_href %}>
+                    {% if site.default_lang == 'en-us' %}
+                      EN
                     {% else %}
                       {{ site.default_lang | upcase }}
-                    {%- endif -%}
+                    {% endif %}
                   </a>
                 {% endif %}
               </li>

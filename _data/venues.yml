@@ -1,9 +1,15 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+"AWS":
+  url: https://skxjz.nhri.cn/
+  color: "#1b4f72"
 
-"PhysRev":
-  url: https://journals.aps.org/
+"WRP":
+  url: https://jour.hhu.edu.cn/szybh/
+  color: "#117864"
 
-"Vision":
-  color: "#009f36"
+"TCSAE":
+  url: https://www.tcsae.org/
+  color: "#7d6608"
+
+"J. IWHR":
+  url: https://journal.iwhr.com/
+  color: "#2e4053"

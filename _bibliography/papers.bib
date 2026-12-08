@@ -1,115 +1,83 @@
 ---
 ---
 
-@string{aps = {American Physical Society,}}
-
-@book{einstein1920relativity,
-  title={Relativity: the Special and General Theory},
-  author={Einstein, Albert},
-  year={1920},
-  publisher={Methuen & Co Ltd},
-  html={relativity.html}
-}
-
-@book{einstein1956investigations,
+@article{he2026lstm,
+  abbr={J. IWHR},
   bibtex_show={true},
-  title={Investigations on the Theory of the Brownian Movement},
-  author={Einstein, Albert},
-  year={1956},
-  publisher={Courier Corporation},
-  preview={brownian-motion.gif}
-}
-
-@article{einstein1950meaning,
-  abbr={AJP},
-  bibtex_show={true},
-  title={The meaning of relativity},
-  author={Einstein, Albert and Taub, AH},
-  journal={American Journal of Physics},
-  volume={18},
-  number={6},
-  pages={403--404},
-  year={1950},
-  publisher={American Association of Physics Teachers}
-}
-
-@article{PhysRev.47.777,
-  abbr={PhysRev},
-  title={Can Quantum-Mechanical Description of Physical Reality Be Considered Complete?},
-  author={Einstein*†, A. and Podolsky*, B. and Rosen*, N.},
-  abstract={In a complete theory there is an element corresponding to each element of reality. A sufficient condition for the reality of a physical quantity is the possibility of predicting it with certainty, without disturbing the system. In quantum mechanics in the case of two physical quantities described by non-commuting operators, the knowledge of one precludes the knowledge of the other. Then either (1) the description of reality given by the wave function in quantum mechanics is not complete or (2) these two quantities cannot have simultaneous reality. Consideration of the problem of making predictions concerning a system on the basis of measurements made on another system that had previously interacted with it leads to the result that if (1) is false then (2) is also false. One is thus led to conclude that the description of reality as given by a wave function is not complete.},
-  journal={Phys. Rev.},
-  location={New Jersey},
-  volume={47},
-  issue={10},
-  pages={777--780},
-  numpages={0},
-  year={1935},
-  month={May},
-  publisher=aps,
-  doi={10.1103/PhysRev.47.777},
-  url={http://link.aps.org/doi/10.1103/PhysRev.47.777},
-  html={https://journals.aps.org/pr/abstract/10.1103/PhysRev.47.777},
-  pdf={example_pdf.pdf},
-  altmetric={248277},
-  dimensions={true},
-  google_scholar_id={qyhmnyLat1gC},
-  video={https://www.youtube-nocookie.com/embed/aqz-KE-bpKQ},
-  additional_info={. *More Information* can be [found here](https://github.com/alshedivat/al-folio/)},
-  annotation={* Example use of superscripts<br>† Albert Einstein},
   selected={true},
-  inspirehep_id = {3255}
-}
-
-@article{einstein1905molekularkinetischen,
-  title={{\"U}ber die von der molekularkinetischen Theorie der W{\"a}rme geforderte Bewegung von in ruhenden Fl{\"u}ssigkeiten suspendierten Teilchen},
-  author={Einstein, A.},
-  journal={Annalen der physik},
-  volume={322},
-  number={8},
-  pages={549--560},
-  year={1905},
-  publisher={Wiley Online Library}
-}
-
-@article{einstein1905movement,
-  abbr={Ann. Phys.},
-  title={Un the movement of small particles suspended in statiunary liquids required by the molecular-kinetic theory 0f heat},
-  author={Einstein, A.},
-  journal={Ann. Phys.},
-  volume={17},
-  pages={549--560},
-  year={1905}
-}
-
-@article{einstein1905electrodynamics,
-  title={On the electrodynamics of moving bodies},
-  author={Einstein, A.},
-  year={1905}
-}
-
-@Article{einstein1905photoelectriceffect,
-  bibtex_show={true},
-  abbr={Ann. Phys.},
-  title="{{\"U}ber einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt}",
-  author={Albert Einstein},
-  abstract={This is the abstract text.},
-  journal={Ann. Phys.},
-  volume={322},
+  title={Optimization method of LSTM incoming water forecasting model for reservoir scheduling},
+  title_zh={面向水库调度的 LSTM 来水预报模型优化方法},
+  author={He, Feng and Yan, Ziqi and Wu, Biqiong and Cao, Hui and Wang, Yicheng and Liu, Zhiyi},
+  author_zh={何峰, 严子奇, 吴碧琼, 曹辉, 王义成, 刘至一},
+  journal={Journal of China Institute of Water Resources and Hydropower Research},
+  journal_zh={中国水利水电科学研究院学报(中英文)},
   number={6},
-  pages={132--148},
-  year={1905},
-  doi={10.1002/andp.19053220607},
-  award={Albert Einstein receveid the **Nobel Prize in Physics** 1921 *for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect*},
-  award_name={Nobel Prize}
+  pages={1--13},
+  year={2026},
+  month={Jul},
+  doi={10.3724/j.jiwhr.20250282},
+  cnki={https://link.cnki.net/urlid/10.1788.TV.20260709.1059.001},
+  abstract={To optimize the adaptation between long short-term memory (LSTM) incoming water forecasting models and reservoir scheduling requirements, this paper proposes an optimization method that directly targets key inflow features required by reservoir regulations, such as minimum flow Q(t-min) and maximum flow Q(t-max) over forecast period t. Using the Three Gorges Reservoir as a case study, multivariate inputs of runoff and rainfall outperform univariate runoff inputs (improving NSE by up to 3.89\% and 9.36\%), and directly forecasting inflow features outperforms forecasting flow time series (improving NSE by up to 10.59\% and 13.52\%). Optimal time steps increase with forecast lead time, and the final optimized model achieves NSE above 0.8 across all datasets.},
+  abstract_zh={针对长短时记忆（LSTM）来水预报模型与水库调度需求的最优适配问题，提出一种面向水库调度的 LSTM 来水预报模型优化方法：识别调度规程所需的预见期 t 内最小流量 Q(t-min)、最大流量 Q(t-max) 等来水特征要素，逐级优化输入、输出、记忆时间与预见期设置。以三峡水库为例，径流与降雨多变量输入优于径流单变量输入（NSE 最高提升 3.89\%、9.36\%），来水特征要素直接输出优于流量时间序列输出（NSE 最高提升 10.59\%、13.52\%），最终优化模型各数据集预报结果 NSE 均达到 0.8 以上。}
 }
 
-@book{przibram1967letters,
+@article{cheng2026controlling,
+  abbr={TCSAE},
   bibtex_show={true},
-  title={Letters on wave mechanics},
-  author={Einstein, Albert and Schrödinger, Erwin and Planck, Max and Lorentz, Hendrik Antoon and Przibram, Karl},
-  year={1967},
-  publisher={Vision},
-  preview={wave-mechanics.gif},
-  abbr={Vision}
+  selected={true},
+  title={Controlling drought-limited water level in the reservoir using emergency water under extreme drought condition},
+  title_zh={考虑极端干旱应急需水的水库分级旱限水位动态控制},
+  author={Cheng, Yaping and Yan, Ziqi and Yan, Denghua and Jiang, Yunzhong and Liu, Zhiyi},
+  author_zh={程雅平, 严子奇, 严登华, 蒋云钟, 刘至一},
+  journal={Transactions of the Chinese Society of Agricultural Engineering (Transactions of the CSAE)},
+  journal_zh={农业工程学报},
+  volume={42},
+  number={1},
+  pages={142--151},
+  year={2026},
+  month={Jan},
+  doi={10.11975/j.issn.1002-6819.202503255},
+  abstract={To address sharp declines in regional water availability and abrupt surges in emergency reservoir water demand under extreme drought, this study proposes a demand-oriented regular-special drought-limited water level (DLWL) determination and dynamic switching control strategy. Applied to the Wangkuai and Xidayang reservoirs and the Shahe and Tanghe irrigation districts in Hebei Province, China, the regular-special DLWL scheme reduces irrigation water shortages in extremely dry years by 66.53 million m3 and 32.45 million m3, respectively, and improves severe-period water supply guarantee rates during consecutive dry years from below 10\% to approximately 90\% and 50\%, transforming acute shortages into wider and shallower patterns.},
+  abstract_zh={为应对极端干旱下区域可用水量骤减与骨干水库应急供水任务突增的问题，以河北省王快、西大洋水库及沙河、唐河灌区为例，提出常规-特殊分级旱限水位确定与动态切换控制策略。结果表明，应用常规-特殊旱限水位后，沙河和唐河灌区在特枯水年缺水量分别减少 6653 万 m3 和 3245 万 m3；在典型连枯年内严重缺水时段供水保障率由不足 10\% 分别提升至约 90\% 和 50\%，有效将极端破坏过程转变为宽浅式破坏。}
+}
+
+@article{liu2025backup,
+  abbr={WRP},
+  bibtex_show={true},
+  selected={true},
+  title={Research on determination and application rules of drought-limited water level of emergency drought-resistant backup reservoirs},
+  title_zh={抗旱应急备用水库旱限水位确定及运用规则研究},
+  author={Liu, Zhiyi and Yan, Ziqi and Yan, Denghua and Chen, Gang and He, Sheng and Cheng, Yaping},
+  author_zh={刘至一, 严子奇, 严登华, 陈刚, 何胜, 程雅平},
+  journal={Water Resources Protection},
+  journal_zh={水资源保护},
+  volume={41},
+  number={3},
+  pages={187--193, 203},
+  year={2025},
+  month={May},
+  doi={10.3880/j.issn.1004-6933.2025.03.022},
+  abstract={Based on the principle of wide and shallow damage, this paper establishes a multi-objective optimization model (solved via NSGA-II and entropy-weighted TOPSIS) minimizing both average period water shortage rate and the number of severe water-shortage periods to determine the drought-limited water level (DLWL) and operational rules of emergency drought-resistant backup reservoirs. Applied to the Deze Reservoir, an emergency backup water source for Kunming City, setting the DLWL reduces severe shortage months for emergency urban water supply from 229 to 34 and monthly average shortage rate from 27.58\% to 12.74\%; joint operation of DLWL with dead storage capacity further reduces severe shortage months to 21 and monthly average shortage rate to 2.52\%.},
+  abstract_zh={基于宽浅式破坏原则，以时段平均缺水率和严重缺水时段数最小为目标建立抗旱应急备用水库旱限水位多目标优化模型（采用 NSGA-II 与熵权 TOPSIS 求解），并提出旱限水位与死库容联合运用规则。应用于昆明市应急备用水源德泽水库，设置旱限水位可使昆明市应急供水严重缺水月数由 229 减少至 34、月均缺水率由 27.58\% 降至 12.74\%；联合死库容运用后，严重缺水月数进一步减少至 21、月均缺水率降低至 2.52\%。}
+}
+
+@article{yan2025three_gorges,
+  abbr={AWS},
+  bibtex_show={true},
+  selected={true},
+  title={Determination and application of drought-limited water level of the Three Gorges Reservoir},
+  title_zh={三峡水库旱限水位确定及运用方式},
+  author={Yan, Ziqi and Liu, Zhiyi and Zhou, Zuhao and Wu, Biqiong and Zhou, Liyao and Cao, Hui and Cheng, Yaping},
+  author_zh={严子奇, 刘至一, 周祖昊, 吴碧琼, 周丽垚, 曹辉, 程雅平},
+  journal={Advances in Water Science},
+  journal_zh={水科学进展},
+  volume={36},
+  number={3},
+  pages={469--480},
+  year={2025},
+  month={May},
+  doi={10.14042/j.cnki.32.1309.2025.03.010},
+  cnki={https://link.cnki.net/urlid/32.1309.P.20250702.1551.002},
+  abstract={This study proposes the functional positioning and a phased determination and operation framework for the drought-limited water level (DLWL) of the Three Gorges Reservoir, integrating temporary water-level raising during the flood season, full impoundment assurance during the replenishment period, and reverse-order recursion during the dry season. Using 2022 as the reference drought year, the flood-season DLWL is calculated as 156.6 m along with daily DLWLs for the storage and dry periods. Compared with current operational rules, implementing phased DLWL controls effectively raises reservoir levels by up to 13.01 m, increases hydropower generation by up to 3.5 billion kWh, and extends downstream water security days across sectors by up to 34 days.},
+  abstract_zh={提出了三峡水库旱限水位的功能定位与分期旱限水位确定思路，结合汛期水位临时抬升、枯水期逆序递推及蓄水期保障蓄满构建分期旱限水位确定方法及运用方式。以 2022 年为典型年算得三峡水库汛期旱限水位 156.6 m 及蓄水期、枯水期逐日旱限水位。与现行调度方式相比，采用分期旱限水位可使水库水位最高抬升 13.01 m，发电量最高增加 35 亿 kW·h，下游各行业用水保障天数最高增加 34 d。}
 }
